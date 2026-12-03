@@ -1,6 +1,6 @@
 -- Set up softwrap and enable spellchecker in markdown files
 vim.api.nvim_create_autocmd("FileType", {
-	pattern = "markdown",
+	pattern = { "markdown", "tex" },
 	callback = function()
 		vim.opt_local.wrap = true -- Enable soft wrapping
 		vim.opt_local.linebreak = true -- Don't break in the middle of a word

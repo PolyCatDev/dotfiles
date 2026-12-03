@@ -8,6 +8,7 @@ local lsp_servers = {
 	"tailwindcss",
 	"clangd",
 	"roslyn_ls",
+    "texlab",
 }
 
 local tools = {
